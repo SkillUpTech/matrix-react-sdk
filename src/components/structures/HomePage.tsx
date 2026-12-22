@@ -46,11 +46,11 @@ const useLMSRole = (): string | null => {
 const getWelcomeSubtextKey = (role: string | null): string => {
     if (role?.toLowerCase() === "teacher") {
         return _td(
-            "This is where you’ll take part in conversations, announcements, and group discussions related to your classes.",
+            "This is where you'll take part in conversations, announcements, and group discussions related to your classes.",
         );
     }
     return _td(
-        "This is where you’ll take part in conversations, announcements, and group discussions related to your learning activities.",
+        "This is where you'll take part in conversations, announcements, and group discussions related to your learning activities.",
     );
 };
 
@@ -111,8 +111,8 @@ const UserWelcomeTop: React.FC = () => {
                     resizeMethod="crop"
                 />
             </MiniAvatarUploader> */}
-            <img src={eaLogo} alt="eA Logo" style={{ width: 115, height: 74, marginBottom: 12 }} />
-            <h1>{_tDom("Welcome to your eA communication space")}</h1>
+            <img src={eaLogo} alt="EA Logo" style={{ width: 115, height: 74, marginBottom: 12 }} />
+            <h1>{_tDom("Welcome to your EA communication space")}</h1>
             <h2>{_tDom(getWelcomeSubtextKey(lmsRole))}</h2>
         </div>
     );
@@ -138,7 +138,7 @@ const HomePage: React.FC<IProps> = ({ justRegistered = false }) => {
         introSection = (
             <React.Fragment>
                 <img src={logoUrl} alt={config.brand} />
-                <h1>{_tDom("Welcome to your eA communication space")}</h1>
+                <h1>{_tDom("Welcome to your EA communication space")}</h1>
                 <h2>{_tDom(getWelcomeSubtextKey(lmsRole))}</h2>
             </React.Fragment>
         );
