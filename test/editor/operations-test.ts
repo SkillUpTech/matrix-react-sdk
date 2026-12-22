@@ -88,7 +88,7 @@ describe("editor/operations: formatting operations", () => {
             expect(range.parts[0].text).toBe(input);
             formatRangeAsLink(range, text);
             expect((renderer.caret as DocumentPosition).offset).toBe(4 + expectation.indexOf("|"));
-            expect(model.parts[0].text).toBe("foo " + expectation.replace("|", "") + " bar");
+            expect(model.parts[0].text).toBe("foo " + expectation.replace(/\|/g, "") + " bar");
         });
     });
 

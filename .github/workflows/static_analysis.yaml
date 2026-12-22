@@ -15,6 +15,10 @@ env:
     # fetchdep.sh needs to know our PR number
     PR_NUMBER: ${{ github.event.pull_request.number }}
 
+permissions:
+    contents: read
+    pull-requests: read
+
 jobs:
     ts_lint:
         name: "Typescript Syntax Check"
