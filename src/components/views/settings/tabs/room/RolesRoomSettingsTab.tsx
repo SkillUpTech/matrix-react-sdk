@@ -196,6 +196,7 @@ export default class RolesRoomSettingsTab extends React.Component<IProps> {
             let parentObj: IContent = {};
             let currentObj = plContent;
             for (const key of keyPath) {
+                if (key === "__proto__" || key === "prototype" || key === "constructor") return;
                 if (!currentObj[key]) {
                     currentObj[key] = {};
                 }

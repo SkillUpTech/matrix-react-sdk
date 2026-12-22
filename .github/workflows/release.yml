@@ -3,6 +3,9 @@ on:
     release:
         types: [published]
 concurrency: ${{ github.workflow }}-${{ github.ref }}
+permissions:
+    contents: read
+
 jobs:
     npm:
         name: Publish

@@ -97,13 +97,13 @@ describe("EventListSummary", function () {
     };
 
     // Generate the same sequence of `events` for `n` users, where each user ID
-    // is created by replacing the first "$" in userIdTemplate with `i` for
+    // is created by replacing "$" in userIdTemplate with `i` for
     // `i = 0 .. n`.
     const generateEventsForUsers = (userIdTemplate: string, n: number, events: MembershipEventParams[]) => {
         let eventsForUsers: MatrixEvent[] = [];
         let userId = "";
         for (let i = 0; i < n; i++) {
-            userId = userIdTemplate.replace("$", String(i));
+            userId = userIdTemplate.replace(/\$/g, String(i));
             events.forEach((e) => {
                 e.userId = userId;
             });
