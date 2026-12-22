@@ -5,6 +5,7 @@ on:
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 permissions:
     contents: read
+    id-token: write # requested by the called release-npm.yml
 
 jobs:
     npm:
